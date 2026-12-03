@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+<html class="dark scroll-smooth" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Fachri Hamzah Pulungan — Junior Web Developer (Laravel)</title>
+<meta name="description" content="Fachri Hamzah Pulungan, Junior Web Developer (Laravel, PHP, MySQL, Tailwind CSS). Siswa PPLG SMK Wikrama 1 Garut, lulus 2027, berpengalaman PKL di PT Arkanova Cipta Inovasi."/>
+<meta name="author" content="Fachri Hamzah Pulungan"/>
+<meta name="theme-color" content="#07090E"/>
+<link rel="canonical" href="https://porto.fachriezh.my.id/"/>
+<link rel="icon" type="image/svg+xml" href="./assets/favicon.svg"/>
+<!-- Pratinjau link (WhatsApp, LinkedIn, dll.) -->
+<meta property="og:type" content="profile"/>
+<meta property="og:locale" content="id_ID"/>
+<meta property="og:site_name" content="CV Digital Fachri Hamzah Pulungan"/>
+<meta property="og:url" content="https://porto.fachriezh.my.id/"/>
+<meta property="og:title" content="Fachri Hamzah Pulungan — Junior Web Developer (Laravel)"/>
+<meta property="og:description" content="Siswa PPLG SMK Wikrama 1 Garut (lulus 2027). Laravel, PHP, MySQL, Tailwind CSS, plus pengalaman PKL mengembangkan aplikasi Android React Native."/>
+<meta property="og:image" content="https://porto.fachriezh.my.id/assets/og-image.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Fachri Hamzah Pulungan",
+  "jobTitle": "Junior Web Developer",
+  "url": "https://porto.fachriezh.my.id/",
+  "image": "https://porto.fachriezh.my.id/assets/projects/foto_profil_web.jpg",
+  "address": { "@type": "PostalAddress", "addressLocality": "Depok", "addressRegion": "Jawa Barat", "addressCountry": "ID" },
+  "knowsAbout": ["Laravel", "PHP", "MySQL", "Tailwind CSS", "JavaScript", "React Native", "TypeScript"],
+  "sameAs": ["https://github.com/hamzahalip", "https://www.linkedin.com/in/fachri-hamzah-1a106333a/"]
+}
+</script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Mode gelap/terang: pilihan disimpan di localStorage; kalau belum pernah dipilih, ikut pengaturan perangkat. Jalan sebelum halaman digambar supaya tidak berkedip. -->
+<script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem("theme"); } catch (e) {}
+      var dark = saved ? saved === "dark" : !window.matchMedia("(prefers-color-scheme: light)").matches;
+      document.documentElement.classList.toggle("dark", dark);
+    })();
+  </script>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    // Warna diambil dari variabel CSS (lihat <style> di bawah), jadi satu kelas yang sama berganti nilai sesuai mode.
+    const v = (name) => `rgb(var(--${name}) / <alpha-value>)`;
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            obsidian: v("obsidian"),
+            "obsidian-card": v("obsidian-card"),
+            "obsidian-elevated": v("obsidian-elevated"),
+            "obsidian-border": v("obsidian-border"),
+            primary: v("primary"),
+            "on-primary": v("on-primary"),
+            white: v("heading"),
+            amber: {
+              350: v("amber-350"),
+              400: v("amber-400"),
+            },
+            emerald: {
+              400: v("emerald-400"),
+              500: v("emerald-500")
+            },
+            cyan: {
+              200: v("cyan-200"),
+              300: v("cyan-300")
+            },
+            "slate-muted": v("slate-muted"),
+            "slate-subtle": v("slate-subtle")
+          },
+          fontFamily: {
+            grotesk: ["Space Grotesk", "sans-serif"],
+            geist: ["Geist", "sans-serif"],
+            mono: ["JetBrains Mono", "monospace"]
+          },
+          boxShadow: {
+            "glow-cyan": "0 0 35px -5px rgba(56, 189, 248, 0.35)",
+            "glow-amber": "0 0 30px -5px rgba(245, 158, 11, 0.3)",
+            "glow-card": "0 10px 40px -15px rgba(0, 0, 0, 0.7)"
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    /* Mode terang (bawaan bila kelas .dark tidak ada) */
+    :root {
+      color-scheme: light;
+      --obsidian: 246 248 251;
+      --obsidian-card: 255 255 255;
+      --obsidian-elevated: 238 242 247;
+      --obsidian-border: 216 224 234;
+      --primary: 3 105 161;
+      --on-primary: 255 255 255;
+      --heading: 11 18 32;
+      --amber-350: 180 83 9;
+      --amber-400: 217 119 6;
+      --emerald-400: 4 120 87;
+      --emerald-500: 5 150 105;
+      --cyan-200: 8 145 178;
+      --cyan-300: 14 116 144;
+      --slate-muted: 84 96 114;
+      --slate-subtle: 51 65 85;
+    }
+    /* Mode gelap */
+    html.dark {
+      color-scheme: dark;
+      --obsidian: 7 9 14;
+      --obsidian-card: 13 17 26;
+      --obsidian-elevated: 20 26 40;
+      --obsidian-border: 31 41 61;
+      --primary: 56 189 248;
+      --on-primary: 7 9 14;
+      --heading: 255 255 255;
+      --amber-350: 251 191 36;
+      --amber-400: 245 158 11;
+      --emerald-400: 52 211 153;
+      --emerald-500: 16 185 129;
+      --cyan-200: 165 243 252;
+      --cyan-300: 103 232 249;
+      --slate-muted: 138 153 173;
+      --slate-subtle: 186 199 213;
+    }
+    html:not(.dark) .shadow-glow-card { box-shadow: 0 10px 30px -18px rgba(15, 23, 42, 0.25); }
+    html:not(.dark) .shadow-2xl { box-shadow: 0 20px 45px -20px rgba(15, 23, 42, 0.25); }
+    html:not(.dark) .grid-paper-pattern { opacity: 0.6; }
+    .material-symbols-outlined.theme-icon-dark { display: none; }
+    html.dark .material-symbols-outlined.theme-icon-dark { display: inline-block; }
+    html.dark .material-symbols-outlined.theme-icon-light { display: none; }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    .grid-paper-pattern {
+      background-image: radial-gradient(rgba(56, 189, 248, 0.12) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+    .noise-layer {
+      background: radial-gradient(circle at 80% 20%, rgba(56, 189, 248, 0.08) 0%, transparent 50%),
+                  radial-gradient(circle at 10% 80%, rgba(245, 158, 11, 0.06) 0%, transparent 40%);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body class="bg-obsidian text-slate-subtle font-geist antialiased selection:bg-primary selection:text-on-primary overflow-x-hidden">
+<!-- Ambient Visual Grid & Gradients -->
+<div class="fixed inset-0 grid-paper-pattern pointer-events-none opacity-40 z-0"></div>
+<div class="fixed inset-0 noise-layer pointer-events-none z-0"></div>
+<!-- Top Navigation Chrome -->
+<header class="sticky top-0 z-50 w-full bg-obsidian/85 backdrop-blur-xl border-b border-obsidian-border">
+<div class="max-w-[1280px] mx-auto px-5 md:px-8 h-20 flex items-center justify-between">
+<!-- Brand Signature -->
+<a class="flex items-center gap-3 group" href="#">
+<div class="w-10 h-10 rounded-lg bg-obsidian-card border border-primary/30 flex items-center justify-center text-primary font-grotesk font-extrabold text-xl group-hover:border-primary group-hover:shadow-[0_0_15px_rgba(56,189,248,0.5)] transition-all">
+        F
+      </div>
+<div class="flex flex-col">
+<span class="font-grotesk font-bold text-white tracking-tight group-hover:text-primary transition-colors text-[15px] sm:text-base md:text-lg whitespace-nowrap">
+          FACHRI HAMZAH P.
+        </span>
+<span class="font-mono text-[10px] sm:text-[11px] text-slate-muted uppercase tracking-wider sm:tracking-widest whitespace-nowrap flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+          Junior Web Developer
+        </span>
+</div>
+</a>
+<!-- Nav Links (Editorial Pill Style) -->
+<nav class="hidden lg:flex items-center gap-1 bg-obsidian-card/90 border border-obsidian-border/80 px-2 py-1.5 rounded-full backdrop-blur-md">
+<a class="px-4 py-1.5 text-sm font-medium text-slate-muted hover:text-white hover:bg-obsidian-elevated rounded-full transition-all" href="#tentang">Tentang</a>
+<a class="px-4 py-1.5 text-sm font-medium text-slate-muted hover:text-white hover:bg-obsidian-elevated rounded-full transition-all" href="#pengalaman">Pengalaman PKL</a>
+<a class="px-4 py-1.5 text-sm font-medium text-slate-muted hover:text-white hover:bg-obsidian-elevated rounded-full transition-all" href="#proyek">Proyek</a>
+<a class="px-4 py-1.5 text-sm font-medium text-slate-muted hover:text-white hover:bg-obsidian-elevated rounded-full transition-all" href="#keahlian">Keahlian</a>
+<a class="px-4 py-1.5 text-sm font-medium text-slate-muted hover:text-white hover:bg-obsidian-elevated rounded-full transition-all" href="#kontak">Kontak</a>
+</nav>
+<!-- Social & Action Links -->
+<div class="flex items-center gap-2 sm:gap-3">
+<!-- Tombol ganti mode gelap/terang -->
+<button aria-label="Ganti ke mode terang" class="flex items-center justify-center w-10 h-10 rounded-lg bg-obsidian-card border border-obsidian-border text-slate-muted hover:text-white hover:border-primary transition-all" id="theme-toggle" title="Ganti mode gelap/terang" type="button">
+<span class="material-symbols-outlined text-[20px] theme-icon-dark" aria-hidden="true">light_mode</span>
+<span class="material-symbols-outlined text-[20px] theme-icon-light" aria-hidden="true">dark_mode</span>
+</button>
+<a aria-label="GitHub" class="hidden sm:flex items-center justify-center w-10 h-10 rounded-lg bg-obsidian-card border border-obsidian-border text-slate-muted hover:text-white hover:border-primary transition-all" href="https://github.com/hamzahalip" rel="noopener noreferrer" target="_blank" title="GitHub">
+<svg aria-hidden="true" class="w-5 h-5" fill="currentColor" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+</a>
+<a aria-label="LinkedIn" class="hidden sm:flex items-center justify-center w-10 h-10 rounded-lg bg-obsidian-card border border-obsidian-border text-slate-muted hover:text-white hover:border-primary transition-all" href="https://www.linkedin.com/in/fachri-hamzah-1a106333a/" rel="noopener noreferrer" target="_blank" title="LinkedIn">
+<svg aria-hidden="true" class="w-[18px] h-[18px]" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+</a>
+<a class="flex items-center gap-2 bg-gradient-to-r from-primary to-cyan-300 text-on-primary font-grotesk font-bold px-4 py-2 rounded-lg text-sm hover:shadow-glow-cyan hover:scale-[1.02] active:scale-95 transition-all" download="" href="./Fachri-Hamzah-Pulungan-CV.pdf">
+<span class="sm:hidden">CV</span><span class="hidden sm:inline">Unduh CV</span>
+<span class="material-symbols-outlined text-[18px]">download</span>
+</a>
+</div>
+</div>
+</header>
+<main class="relative z-10 w-full">
+<!-- ==================== HERO SECTION ==================== -->
+<section class="relative w-full border-b border-obsidian-border pt-12 pb-20 md:pt-20 md:pb-28 overflow-hidden">
+<div class="max-w-[1280px] mx-auto px-5 md:px-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+<!-- Left Editorial Intro (7 Cols) -->
+<div class="lg:col-span-7 flex flex-col items-start">
+<!-- Editorial Issue Tag -->
+<div class="flex flex-wrap items-center gap-3 mb-6">
+<span class="font-mono text-xs font-semibold uppercase tracking-widest text-primary px-3 py-1 rounded border border-primary/30 bg-primary/10 flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary animate-ping"></span>
+              CV Digital · Diperbarui Des 2026
+            </span>
+<span class="text-xs font-mono text-slate-muted">// Depok, Jawa Barat</span>
+</div>
+<!-- Main Typographic Headline -->
+<h1 class="font-grotesk font-extrabold text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-white tracking-tight leading-[1.08] mb-6">
+            Fondasi Kuat di <span class="bg-gradient-to-r from-primary via-cyan-200 to-amber-350 bg-clip-text text-transparent">Laravel</span>, Teruji di Proyek Nyata.
+          </h1>
+<!-- Role & Bio -->
+<div class="pl-4 border-l-2 border-primary/50 mb-8 space-y-3">
+<p class="font-grotesk font-medium text-lg md:text-xl text-white">
+              Fachri Hamzah Pulungan — <span class="text-amber-350 font-normal">Junior Web Developer</span>
+</p>
+<p class="text-slate-muted text-base md:text-lg leading-relaxed max-w-2xl">
+              Siswa kelas XII Pengembangan Perangkat Lunak dan Gim (PPLG) di <strong class="text-slate-subtle">SMK Wikrama 1 Garut</strong>, lulus 2027. Membangun aplikasi web dengan Laravel, PHP, MySQL, dan Tailwind CSS. Saat PKL di <strong class="text-slate-subtle">PT Arkanova Cipta Inovasi</strong>, ikut mengembangkan dua aplikasi Android dengan React Native dan TypeScript dalam alur kerja tim.
+            </p>
+</div>
+<!-- Quick Interactive Pill Status -->
+<div class="flex flex-wrap items-center gap-3 mb-8">
+<div class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 font-mono text-xs">
+<span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+              Siap kerja penuh waktu setelah lulus (2027)
+            </div>
+<div class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-obsidian-card border border-obsidian-border text-slate-subtle font-mono text-xs">
+<span class="material-symbols-outlined text-[15px] text-primary">task_alt</span>
+              PKL selesai · 2 aplikasi Android
+            </div>
+</div>
+<!-- CTA Buttons -->
+<div class="flex flex-wrap items-center gap-4">
+<a class="flex items-center gap-2.5 bg-primary text-on-primary px-6 py-3.5 rounded-xl font-grotesk font-bold text-base hover:shadow-glow-cyan hover:brightness-110 active:scale-95 transition-all" href="https://wa.me/6285770237679" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span>Hubungi via WhatsApp</span>
+</a>
+<a class="flex items-center gap-2 px-6 py-3.5 rounded-xl bg-obsidian-card border border-obsidian-border text-white font-grotesk font-semibold text-base hover:border-primary/60 hover:bg-obsidian-elevated transition-all" download="" href="./Fachri-Hamzah-Pulungan-CV.pdf">
+<span>Unduh CV (PDF)</span>
+<span class="material-symbols-outlined text-[20px]">download</span>
+</a>
+</div>
+<!-- Contact Mini Ribbon -->
+<div class="flex flex-wrap items-center gap-6 mt-10 pt-6 border-t border-obsidian-border w-full text-xs font-mono text-slate-muted">
+<div class="flex items-center gap-1.5 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[16px] text-primary">mail</span>
+<a href="mailto:fachrihamzah156@gmail.com">fachrihamzah156@gmail.com</a>
+</div>
+<div class="flex items-center gap-1.5 hover:text-amber-350 transition-colors">
+<span class="material-symbols-outlined text-[16px] text-amber-350">call</span>
+<a href="tel:+6285770237679">+62 857 7023 7679</a>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-slate-muted">location_on</span>
+<span>Depok, Jawa Barat</span>
+</div>
+</div>
+</div>
+<!-- Right Hero Portrait Framing Showcase (5 Cols) -->
+<div class="lg:col-span-5 flex justify-center lg:justify-end relative">
+<!-- Outer Architectural Ambient Glow -->
+<div class="absolute -inset-4 bg-gradient-to-tr from-primary/20 via-transparent to-amber-400/10 rounded-3xl blur-2xl opacity-70 pointer-events-none"></div>
+<!-- Main Portrait Stage Container -->
+<div class="relative w-full max-w-[420px] bg-obsidian-card border border-obsidian-border rounded-2xl p-4 md:p-5 shadow-2xl">
+<!-- Terminal Header Badge -->
+<div class="flex items-center justify-between pb-3 mb-3 border-b border-obsidian-border">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-red-500/80"></span>
+<span class="w-3 h-3 rounded-full bg-amber-400/80"></span>
+<span class="w-3 h-3 rounded-full bg-emerald-400/80"></span>
+<span class="ml-2 font-mono text-[11px] text-slate-muted">fachri_profile.php</span>
+</div>
+<span class="font-mono text-[10px] px-2 py-0.5 rounded bg-primary/10 border border-primary/30 text-primary font-bold">LULUS 2027</span>
+</div>
+<!-- Portrait Frame Image -->
+<div class="relative w-full aspect-[4/5] rounded-xl overflow-hidden border border-primary/30 bg-obsidian-elevated shadow-inner group">
+<img alt="Foto profil Fachri Hamzah Pulungan" class="w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105" fetchpriority="high" height="964" src="./assets/projects/foto_profil_web.jpg" width="720"/>
+<!-- Subtle bottom gradient feather for text legibility -->
+<div class="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-obsidian via-obsidian/60 to-transparent pointer-events-none"></div>
+<!-- Overlaid Editorial Identification Pill -->
+<div class="absolute bottom-4 inset-x-4 p-3 rounded-lg bg-obsidian-card/90 backdrop-blur-md border border-white/10 flex items-center justify-between">
+<div>
+<div class="font-grotesk font-bold text-white text-sm">Fachri Hamzah Pulungan</div>
+<div class="font-mono text-[11px] text-primary">PPLG · SMK Wikrama 1 Garut</div>
+</div>
+<div class="w-8 h-8 rounded-full bg-primary/10 border border-primary/30 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[16px]">code</span>
+</div>
+</div>
+</div>
+<!-- Floating Badge 1: Top Right of Card -->
+<div class="absolute -top-4 -right-3 md:-right-6 bg-obsidian-elevated/95 backdrop-blur-md border border-amber-350/50 rounded-xl px-3.5 py-2 shadow-glow-amber flex items-center gap-2.5 animate-bounce" style="animation-duration: 4s;">
+<span class="material-symbols-outlined text-amber-350 text-[20px]">work_history</span>
+<div>
+<div class="font-mono text-[10px] text-slate-muted leading-tight">PKL Selesai</div>
+<div class="font-grotesk font-extrabold text-amber-350 text-xs uppercase">PT Arkanova</div>
+</div>
+</div>
+<!-- Floating Badge 2: Bottom Left of Card -->
+<div class="absolute -bottom-5 -left-3 md:-left-6 bg-obsidian-elevated/95 backdrop-blur-md border border-primary/50 rounded-xl px-4 py-2.5 shadow-glow-cyan flex items-center gap-2.5">
+<div class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></div>
+<div>
+<div class="font-grotesk font-bold text-white text-xs">Laravel &amp; Tailwind</div>
+<div class="font-mono text-[10px] text-slate-muted">Web Developer</div>
+</div>
+</div>
+<!-- Bottom Metric Bar -->
+<div class="grid grid-cols-3 gap-2 mt-4 pt-3 border-t border-obsidian-border text-center font-mono">
+<div class="p-2 rounded bg-obsidian-elevated border border-obsidian-border">
+<span class="text-xs text-slate-muted block">Sekolah</span>
+<span class="text-xs font-bold text-white font-grotesk">Wikrama</span>
+</div>
+<div class="p-2 rounded bg-obsidian-elevated border border-obsidian-border">
+<span class="text-xs text-slate-muted block">PKL</span>
+<span class="text-xs font-bold text-primary font-grotesk">Arkanova</span>
+</div>
+<div class="p-2 rounded bg-obsidian-elevated border border-obsidian-border">
+<span class="text-xs text-slate-muted block">Lulus</span>
+<span class="text-xs font-bold text-amber-350 font-grotesk">2027</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ==================== ABOUT & EDUCATION SECTION ==================== -->
+<section class="w-full py-20 border-b border-obsidian-border bg-obsidian-card/40" id="tentang">
+<div class="max-w-[1280px] mx-auto px-5 md:px-8">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+<div>
+<span class="font-mono text-xs uppercase tracking-widest text-primary">// 01 — Profil</span>
+<h2 class="font-grotesk font-extrabold text-3xl sm:text-4xl text-white mt-1">
+            Tentang Saya &amp; Pendidikan
+          </h2>
+</div>
+<p class="text-slate-muted text-sm max-w-md">
+          Belajar pemrograman sejak kelas X, dari Java dan PHP dasar sampai membangun aplikasi Laravel lengkap.
+        </p>
+</div>
+<!-- Bento Grid: Bio Narrative + Education -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Left: Bio Statement (7 Cols) -->
+<div class="lg:col-span-7 bg-obsidian-card border border-obsidian-border rounded-2xl p-7 md:p-8 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between pb-4 mb-5 border-b border-obsidian-border">
+<span class="font-grotesk font-bold text-lg text-white flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">badge</span>
+                Profil Singkat
+              </span>
+<span class="font-mono text-xs text-slate-muted">tentang_saya.md</span>
+</div>
+<p class="text-slate-subtle leading-relaxed mb-4 text-base md:text-lg">
+              Halo! Saya <strong class="text-white">Fachri Hamzah Pulungan</strong>, siswa kelas XII jurusan <em>Pengembangan Perangkat Lunak dan Gim (PPLG)</em> yang sedang menyiapkan diri untuk berkarier sebagai <strong class="text-primary">Junior Web Developer</strong>.
+            </p>
+<p class="text-slate-muted text-sm md:text-base leading-relaxed mb-6">
+              Di kelas X–XI saya belajar Java dasar, PHP, HTML, dan CSS, lalu berlanjut ke Laravel untuk membangun aplikasi web lengkap dengan login, database, dan CRUD. Saat PKL, saya mendapat pengalaman pertama di tim pengembang profesional: menulis kode React Native dan TypeScript, menambah tes otomatis, dan mengirim perubahan lewat pull request yang ditinjau pembimbing.
+            </p>
+<!-- Focus Pillars -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-4 border-t border-obsidian-border">
+<div class="p-3.5 rounded-xl bg-obsidian-elevated border border-obsidian-border">
+<span class="material-symbols-outlined text-primary text-[22px] mb-1">dns</span>
+<h4 class="font-grotesk font-bold text-white text-sm">Laravel Lengkap</h4>
+<p class="text-xs text-slate-muted mt-0.5">Login, database, dan CRUD dari awal sampai jadi.</p>
+</div>
+<div class="p-3.5 rounded-xl bg-obsidian-elevated border border-obsidian-border">
+<span class="material-symbols-outlined text-amber-350 text-[22px] mb-1">merge</span>
+<h4 class="font-grotesk font-bold text-white text-sm">Kerja Tim via Git</h4>
+<p class="text-xs text-slate-muted mt-0.5">Pull request, review, dan catatan keputusan teknis.</p>
+</div>
+<div class="p-3.5 rounded-xl bg-obsidian-elevated border border-obsidian-border">
+<span class="material-symbols-outlined text-emerald-400 text-[22px] mb-1">bug_report</span>
+<h4 class="font-grotesk font-bold text-white text-sm">Teliti &amp; Teruji</h4>
+<p class="text-xs text-slate-muted mt-0.5">Cari akar masalah, lalu kunci dengan tes otomatis.</p>
+</div>
+</div>
+</div>
+<!-- Bottom Personal Info -->
+<div class="flex flex-wrap items-center gap-x-4 gap-y-2 mt-8 pt-5 border-t border-obsidian-border font-mono text-xs text-slate-muted">
+<div><span class="text-white">Status:</span> Siswa kelas XII, lulus 2027</div>
+<div>•</div>
+<div><span class="text-white">Domisili:</span> Depok, Jawa Barat</div>
+<div>•</div>
+<div><span class="text-white">Bahasa:</span> Indonesia (native), Inggris (dokumentasi teknis)</div>
+</div>
+</div>
+<!-- Right: Education Box (5 Cols) -->
+<div class="lg:col-span-5 flex flex-col gap-6" id="pendidikan">
+<div class="bg-obsidian-card border border-obsidian-border rounded-2xl p-7 flex-1 flex flex-col">
+<div class="flex items-center justify-between mb-4">
+<span class="px-3 py-1 rounded-md bg-primary/10 border border-primary/30 text-primary font-mono text-xs font-bold">
+                2024 — 2027
+              </span>
+<span class="material-symbols-outlined text-slate-muted text-[24px]">school</span>
+</div>
+<h3 class="font-grotesk font-extrabold text-2xl text-white">SMK Wikrama 1 Garut</h3>
+<p class="text-amber-350 font-grotesk font-medium text-sm mt-1">
+              Pengembangan Perangkat Lunak dan Gim (PPLG)
+            </p>
+<p class="text-slate-muted text-xs font-mono mt-1">Sekolah berasrama (boarding school) · Garut, Jawa Barat</p>
+<!-- Mini timeline -->
+<ol class="mt-6 space-y-4 border-l border-obsidian-border pl-5">
+<li class="relative">
+<span class="absolute -left-[25px] top-1 w-2.5 h-2.5 rounded-full bg-primary"></span>
+<div class="font-mono text-xs text-primary">Kelas X–XI · 2024–2026</div>
+<p class="text-sm text-slate-subtle mt-0.5">Java dasar (OOP), PHP, HTML, CSS, MySQL, lalu Laravel dan Git/GitHub.</p>
+</li>
+<li class="relative">
+<span class="absolute -left-[25px] top-1 w-2.5 h-2.5 rounded-full bg-amber-350"></span>
+<div class="font-mono text-xs text-amber-350">Kelas XII · Sep–Nov 2026</div>
+<p class="text-sm text-slate-subtle mt-0.5">PKL sebagai Web Developer di PT Arkanova Cipta Inovasi.</p>
+</li>
+<li class="relative">
+<span class="absolute -left-[25px] top-1 w-2.5 h-2.5 rounded-full border-2 border-slate-muted bg-obsidian"></span>
+<div class="font-mono text-xs text-slate-muted">2027</div>
+<p class="text-sm text-slate-subtle mt-0.5">Uji kompetensi jurusan dan kelulusan.</p>
+</li>
+</ol>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ==================== EXPERIENCE (PKL) SECTION ==================== -->
+<section class="w-full py-20 border-b border-obsidian-border" id="pengalaman">
+<div class="max-w-[1280px] mx-auto px-5 md:px-8">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-4">
+<div>
+<span class="font-mono text-xs uppercase tracking-widest text-primary">// 02 — Pengalaman</span>
+<h2 class="font-grotesk font-extrabold text-3xl sm:text-4xl text-white mt-1">
+            Praktik Kerja Lapangan (PKL)
+          </h2>
+</div>
+<p class="text-slate-muted text-sm max-w-md">
+          Proyek internal milik perusahaan. Kode sumbernya tidak dipublikasikan; yang ditulis di sini adalah kontribusi saya.
+        </p>
+</div>
+<!-- Experience Timeline Card -->
+<div class="relative border-l-2 border-primary/40 pl-6 md:pl-10 ml-2 md:ml-4">
+<!-- Timeline Marker Node -->
+<div class="absolute -left-[9px] top-2 w-4 h-4 rounded-full bg-obsidian border-2 border-primary flex items-center justify-center">
+<div class="w-1.5 h-1.5 rounded-full bg-primary"></div>
+</div>
+<!-- Main Experience Block -->
+<div class="bg-obsidian-card border border-obsidian-border rounded-2xl p-6 md:p-8 shadow-glow-card">
+<div class="flex flex-col md:flex-row md:items-start justify-between gap-3 pb-5 mb-6 border-b border-obsidian-border">
+<div>
+<div class="flex flex-wrap items-center gap-2 mb-1.5">
+<span class="px-2.5 py-0.5 rounded bg-amber-400/10 border border-amber-400/30 text-amber-350 font-mono text-xs font-semibold">
+                  Praktik Kerja Lapangan
+                </span>
+</div>
+<h3 class="font-grotesk font-extrabold text-2xl text-white">
+                Web Developer (PKL)
+              </h3>
+<p class="font-grotesk font-semibold text-lg text-primary mt-0.5">
+                PT Arkanova Cipta Inovasi (Arkanova)
+              </p>
+<p class="text-slate-muted text-sm mt-2 max-w-2xl leading-relaxed">
+                Penyedia layanan internet berbasis fiber optik dan solusi IT yang beroperasi di wilayah Garut, Jawa Barat. <strong class="text-slate-subtle">JABNET</strong> adalah merek layanan internetnya.
+              </p>
+</div>
+<!-- Date Range -->
+<div class="flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-obsidian-elevated border border-obsidian-border text-slate-muted font-mono text-xs self-start whitespace-nowrap">
+<span class="material-symbols-outlined text-[16px] text-primary">calendar_today</span>
+<span>1 Sep — 20 Nov 2026</span>
+</div>
+</div>
+<!-- Numbers at a glance -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-8">
+<div class="p-4 rounded-xl bg-obsidian-elevated/70 border border-obsidian-border">
+<div class="font-grotesk font-extrabold text-2xl text-white">2</div>
+<div class="text-xs text-slate-muted mt-0.5">aplikasi Android dikerjakan</div>
+</div>
+<div class="p-4 rounded-xl bg-obsidian-elevated/70 border border-obsidian-border">
+<div class="font-grotesk font-extrabold text-2xl text-primary">6</div>
+<div class="text-xs text-slate-muted mt-0.5">versi rilis WowOmni di Google Play (uji internal)</div>
+</div>
+<div class="p-4 rounded-xl bg-obsidian-elevated/70 border border-obsidian-border">
+<div class="font-grotesk font-extrabold text-2xl text-amber-350">±28</div>
+<div class="text-xs text-slate-muted mt-0.5">layar diterapkan dari desain Figma</div>
+</div>
+<div class="p-4 rounded-xl bg-obsidian-elevated/70 border border-obsidian-border">
+<div class="font-grotesk font-extrabold text-2xl text-emerald-400">511</div>
+<div class="text-xs text-slate-muted mt-0.5">tes otomatis lulus sebelum tiap rilis</div>
+</div>
+</div>
+<!-- Two PKL projects -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+<!-- WowOmni -->
+<article class="p-6 rounded-xl bg-obsidian-elevated/70 border border-obsidian-border hover:border-primary/50 transition-all flex flex-col">
+<div class="flex items-center gap-3 mb-4">
+<div class="w-10 h-10 rounded-lg bg-primary/10 text-primary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[22px]">support_agent</span>
+</div>
+<div>
+<h4 class="font-grotesk font-bold text-white text-lg leading-tight">WowOmni</h4>
+<span class="text-xs font-mono text-slate-muted">Aplikasi Android layanan pelanggan JABNET</span>
+</div>
+</div>
+<ul class="space-y-2.5 text-sm text-slate-subtle leading-relaxed flex-1">
+<li class="flex gap-2"><span class="text-primary mt-0.5">▸</span><span>Mengembangkan dan merilis aplikasi Android WowOmni dengan React Native, Expo, dan TypeScript, sebanyak 6 versi rilis (1.0.0 sampai 1.1.1) di Google Play jalur pengujian internal.</span></li>
+<li class="flex gap-2"><span class="text-primary mt-0.5">▸</span><span>Memperbarui basis aplikasi dari Chatwoot Mobile 4.9.1 ke 4.9.11 (perbaikan crash dan stabilitas), serta menguji coba versi 4.11.3.</span></li>
+<li class="flex gap-2"><span class="text-primary mt-0.5">▸</span><span>Menemukan penyebab fitur Simpan Gambar ke Galeri yang selalu gagal (versi pustaka berubah), memperbaikinya, lalu menambah tes otomatis.</span></li>
+<li class="flex gap-2"><span class="text-primary mt-0.5">▸</span><span>Memperbaiki ikon notifikasi yang tidak tampil di HP Xiaomi/Redmi dengan membuat ikon notifikasi khusus.</span></li>
+<li class="flex gap-2"><span class="text-primary mt-0.5">▸</span><span>Mengatasi pesan baru yang kadang tidak muncul dengan memuat ulang data setelah koneksi real-time tersambung kembali.</span></li>
+<li class="flex gap-2"><span class="text-primary mt-0.5">▸</span><span>Menjaga kualitas dengan 511 tes otomatis yang lulus sebelum tiap rilis, serta menyiapkan file rilis (AAB) dan catatan perubahan per versi.</span></li>
+</ul>
+<div class="flex flex-wrap gap-2 mt-5 pt-4 border-t border-obsidian-border">
+<span class="px-2.5 py-1 rounded bg-obsidian border border-obsidian-border text-slate-subtle font-mono text-xs">React Native</span><span class="px-2.5 py-1 rounded bg-obsidian border border-obsidian-border text-slate-subtle font-mono text-xs">Expo</span><span class="px-2.5 py-1 rounded bg-obsidian border border-obsidian-border text-slate-subtle font-mono text-xs">TypeScript</span><span class="px-2.5 py-1 rounded bg-obsidian border border-obsidian-border text-slate-subtle font-mono text-xs">Chatwoot</span><span class="px-2.5 py-1 rounded bg-obsidian border border-obsidian-border text-slate-subtle font-mono text-xs">Google Play</span>
+</div>
+</article>
+<!-- JABNET Pelanggan -->
+<article class="p-6 rounded-xl bg-obsidian-elevated/70 border border-obsidian-border hover:border-amber-350/60 transition-all flex flex-col">
+<div class="flex items-center gap-3 mb-4">
+<div class="w-10 h-10 rounded-lg bg-amber-350/10 text-amber-350 flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[22px]">smartphone</span>
+</div>
+<div>
+<h4 class="font-grotesk font-bold text-white text-lg leading-tight">JABNET Pelanggan</h4>
+<span class="text-xs font-mono text-slate-muted">Aplikasi Android pelanggan, terhubung ke Billing JABNET</span>
+</div>
+</div>
+<ul class="space-y-2.5 text-sm text-slate-subtle leading-relaxed flex-1">
+<li class="flex gap-2"><span class="text-amber-350 mt-0.5">▸</span><span>Mengembangkan aplikasi Android JABNET untuk pelanggan dengan React Native, Expo, dan TypeScript, terhubung ke sistem Billing JABNET.</span></li>
+<li class="flex gap-2"><span class="text-amber-350 mt-0.5">▸</span><span>Menerapkan desain baru (biru dengan aksen kuning) dari mockup Figma ke sekitar 28 layar: kop halaman bergradasi, ikon ilustrasi, tombol aksen, dan navigasi bawah.</span></li>
+<li class="flex gap-2"><span class="text-amber-350 mt-0.5">▸</span><span>Menambahkan fitur Ambil Foto di halaman Upload Bukti Transfer, termasuk izin kamera, lalu mengujinya langsung di HP.</span></li>
+<li class="flex gap-2"><span class="text-amber-350 mt-0.5">▸</span><span>Memperbaiki tombol Kembali di halaman Riwayat Pembayaran dan titik hiasan yang tertutup tombol di kop halaman, disertai tes otomatis.</span></li>
+<li class="flex gap-2"><span class="text-amber-350 mt-0.5">▸</span><span>Memperbaiki masalah login dan Tambah Komplain, serta menguji aplikasi dalam kondisi tanpa internet, tutup paksa, dan berjalan di latar belakang.</span></li>
+<li class="flex gap-2"><span class="text-amber-350 mt-0.5">▸</span><span>Bekerja lewat Git/GitHub: membuat pull request yang ditinjau dan digabung pembimbing, serta menulis catatan keputusan teknis (ADR).</span></li>
+</ul>
+<div class="flex flex-wrap gap-2 mt-5 pt-4 border-t border-obsidian-border">
+<span class="px-2.5 py-1 rounded bg-obsidian border border-obsidian-border text-slate-subtle font-mono text-xs">React Native</span><span class="px-2.5 py-1 rounded bg-obsidian border border-obsidian-border text-slate-subtle font-mono text-xs">Expo</span><span class="px-2.5 py-1 rounded bg-obsidian border border-obsidian-border text-slate-subtle font-mono text-xs">TypeScript</span><span class="px-2.5 py-1 rounded bg-obsidian border border-obsidian-border text-slate-subtle font-mono text-xs">Figma</span><span class="px-2.5 py-1 rounded bg-obsidian border border-obsidian-border text-slate-subtle font-mono text-xs">Git &amp; GitHub</span>
+</div>
+</article>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ==================== PROJECTS SECTION ==================== -->
+<section class="w-full py-20 border-b border-obsidian-border bg-obsidian-card/40" id="proyek">
+<div class="max-w-[1280px] mx-auto px-5 md:px-8">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-4">
+<div>
+<span class="font-mono text-xs uppercase tracking-widest text-primary">// 03 — Proyek Pribadi &amp; Sekolah</span>
+<h2 class="font-grotesk font-extrabold text-3xl sm:text-4xl text-white mt-1">
+            Proyek Laravel Pilihan
+          </h2>
+</div>
+<a class="inline-flex items-center gap-2 font-mono text-xs text-primary hover:text-white transition-colors" href="https://github.com/hamzahalip?tab=repositories" rel="noopener noreferrer" target="_blank">
+<span>Lihat semua repositori di GitHub</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<!-- Projects Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+<!-- Project 1: Buku Kontak -->
+<article class="bg-obsidian-card border border-obsidian-border rounded-2xl overflow-hidden group hover:border-primary transition-all duration-300 flex flex-col justify-between shadow-glow-card">
+<div>
+<div class="relative w-full aspect-video overflow-hidden border-b border-obsidian-border bg-obsidian-elevated">
+<img alt="Tampilan Aplikasi Buku Kontak Digital" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700" height="620" src="./assets/projects/buku_kontak.jpg" width="1200"/>
+<div class="absolute top-3.5 left-3.5">
+<span class="px-3 py-1 rounded-md bg-obsidian/90 backdrop-blur-md border border-primary/40 text-primary font-mono text-xs font-bold">Laravel · CRUD</span>
+</div>
+</div>
+<div class="p-6 md:p-8">
+<h3 class="font-grotesk font-extrabold text-2xl text-white group-hover:text-primary transition-colors">
+                Aplikasi Buku Kontak Digital
+              </h3>
+<p class="text-slate-muted text-sm leading-relaxed mt-3">
+                Aplikasi pengelolaan kontak dengan login pengguna, pengelompokan kontak per grup dan perusahaan, pencarian, serta fitur tambah, ubah, dan hapus data yang responsif.
+              </p>
+<div class="flex flex-wrap gap-2 mt-5">
+<span class="px-2.5 py-1 rounded bg-obsidian-elevated border border-obsidian-border text-slate-subtle font-mono text-xs">Laravel 12</span><span class="px-2.5 py-1 rounded bg-obsidian-elevated border border-obsidian-border text-slate-subtle font-mono text-xs">PHP</span><span class="px-2.5 py-1 rounded bg-obsidian-elevated border border-obsidian-border text-slate-subtle font-mono text-xs">Blade</span><span class="px-2.5 py-1 rounded bg-obsidian-elevated border border-obsidian-border text-slate-subtle font-mono text-xs">MySQL</span><span class="px-2.5 py-1 rounded bg-obsidian-elevated border border-obsidian-border text-slate-subtle font-mono text-xs">Tailwind CSS</span><span class="px-2.5 py-1 rounded bg-obsidian-elevated border border-obsidian-border text-slate-subtle font-mono text-xs">Breeze (Auth)</span>
+</div>
+</div>
+</div>
+<div class="p-6 md:p-8 pt-0">
+<a class="w-full py-2.5 px-4 rounded-xl bg-obsidian-elevated border border-obsidian-border text-white font-grotesk font-semibold text-sm hover:border-primary transition-all flex items-center justify-center gap-2" href="https://github.com/hamzahalip/Aplikasi-Buku-Kontak-ATS-" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">code</span>
+<span>Lihat Source Code di GitHub</span>
+</a>
+</div>
+</article>
+<!-- Project 2: Nabung Yuk -->
+<article class="bg-obsidian-card border border-obsidian-border rounded-2xl overflow-hidden group hover:border-amber-350 transition-all duration-300 flex flex-col justify-between shadow-glow-card">
+<div>
+<div class="relative w-full aspect-video overflow-hidden border-b border-obsidian-border bg-obsidian-elevated">
+<img alt="Tampilan Aplikasi Nabung Yuk" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700" height="620" src="./assets/projects/catatan_keuangan.jpg" width="1200"/>
+<div class="absolute top-3.5 left-3.5">
+<span class="px-3 py-1 rounded-md bg-obsidian/90 backdrop-blur-md border border-amber-350/40 text-amber-350 font-mono text-xs font-bold">Laravel · Keuangan</span>
+</div>
+</div>
+<div class="p-6 md:p-8">
+<h3 class="font-grotesk font-extrabold text-2xl text-white group-hover:text-amber-350 transition-colors">
+                Nabung Yuk — Catatan Keuangan
+              </h3>
+<p class="text-slate-muted text-sm leading-relaxed mt-3">
+                Aplikasi pencatat pemasukan dan pengeluaran dengan kategori transaksi, ringkasan saldo otomatis, dan riwayat transaksi, dilengkapi login pengguna.
+              </p>
+<div class="flex flex-wrap gap-2 mt-5">
+<span class="px-2.5 py-1 rounded bg-obsidian-elevated border border-obsidian-border text-slate-subtle font-mono text-xs">Laravel 12</span><span class="px-2.5 py-1 rounded bg-obsidian-elevated border border-obsidian-border text-slate-subtle font-mono text-xs">PHP</span><span class="px-2.5 py-1 rounded bg-obsidian-elevated border border-obsidian-border text-slate-subtle font-mono text-xs">Blade</span><span class="px-2.5 py-1 rounded bg-obsidian-elevated border border-obsidian-border text-slate-subtle font-mono text-xs">Tailwind CSS</span><span class="px-2.5 py-1 rounded bg-obsidian-elevated border border-obsidian-border text-slate-subtle font-mono text-xs">Breeze (Auth)</span>
+</div>
+</div>
+</div>
+<div class="p-6 md:p-8 pt-0">
+<a class="w-full py-2.5 px-4 rounded-xl bg-obsidian-elevated border border-obsidian-border text-white font-grotesk font-semibold text-sm hover:border-amber-350 transition-all flex items-center justify-center gap-2" href="https://github.com/hamzahalip/Aplikasi-Nabung-Yuk" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">code</span>
+<span>Lihat Source Code di GitHub</span>
+</a>
+</div>
+</article>
+</div>
+<!-- Other practice projects -->
+<div class="mt-10 bg-obsidian-card border border-obsidian-border rounded-2xl p-6 md:p-8">
+<h3 class="font-grotesk font-bold text-white text-lg mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-slate-muted text-[20px]">folder_open</span>
+            Proyek Latihan Lainnya
+          </h3>
+<div class="divide-y divide-obsidian-border">
+<a class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 py-3 group" href="https://github.com/hamzahalip/crud-laravel-bootstrap" rel="noopener noreferrer" target="_blank">
+<div><span class="font-mono text-sm text-white group-hover:text-primary transition-colors">crud-laravel-bootstrap</span><span class="text-sm text-slate-muted"> — Latihan CRUD dengan Laravel dan Bootstrap</span></div>
+<span class="font-mono text-xs text-slate-muted">Laravel · PHP · Bootstrap</span>
+</a>
+<a class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 py-3 group" href="https://github.com/hamzahalip/projek-revo-u" rel="noopener noreferrer" target="_blank">
+<div><span class="font-mono text-sm text-white group-hover:text-primary transition-colors">projek-revo-u</span><span class="text-sm text-slate-muted"> — Website profil sederhana, tugas Coding Camp RevoU</span></div>
+<span class="font-mono text-xs text-slate-muted">HTML · CSS · JavaScript</span>
+</a>
+<a class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 py-3 group" href="https://github.com/hamzahalip/toko-buah" rel="noopener noreferrer" target="_blank">
+<div><span class="font-mono text-sm text-white group-hover:text-primary transition-colors">toko-buah</span><span class="text-sm text-slate-muted"> — Aplikasi toko sederhana, tugas semester 2 PPLG</span></div>
+<span class="font-mono text-xs text-slate-muted">PHP native</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- ==================== SKILLS & CERTIFICATION SECTION ==================== -->
+<section class="w-full py-20 border-b border-obsidian-border" id="keahlian">
+<div class="max-w-[1280px] mx-auto px-5 md:px-8">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-4">
+<div>
+<span class="font-mono text-xs uppercase tracking-widest text-primary">// 04 — Keahlian</span>
+<h2 class="font-grotesk font-extrabold text-3xl sm:text-4xl text-white mt-1">
+            Keahlian &amp; Sertifikat
+          </h2>
+</div>
+<p class="text-slate-muted text-sm max-w-md">
+          Setiap keahlian ditulis bersama proyek tempat saya memakainya.
+        </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+<!-- Col 1: Web (main) -->
+<div class="bg-obsidian-card border border-primary/40 rounded-2xl p-6 flex flex-col">
+<div class="flex items-center gap-3 mb-5">
+<div class="w-10 h-10 rounded-lg bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">language</span>
+</div>
+<div>
+<h3 class="font-grotesk font-bold text-white text-base">Web</h3>
+<span class="text-xs font-mono text-primary">Keahlian utama</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1.5 rounded-lg bg-obsidian-elevated border border-primary/40 text-white text-xs font-mono">Laravel</span>
+<span class="px-3 py-1.5 rounded-lg bg-obsidian-elevated border border-obsidian-border text-white text-xs font-mono">PHP</span>
+<span class="px-3 py-1.5 rounded-lg bg-obsidian-elevated border border-obsidian-border text-white text-xs font-mono">Blade</span>
+<span class="px-3 py-1.5 rounded-lg bg-obsidian-elevated border border-obsidian-border text-white text-xs font-mono">MySQL</span>
+<span class="px-3 py-1.5 rounded-lg bg-obsidian-elevated border border-obsidian-border text-white text-xs font-mono">Tailwind CSS</span>
+<span class="px-3 py-1.5 rounded-lg bg-obsidian-elevated border border-obsidian-border text-white text-xs font-mono">Bootstrap</span>
+<span class="px-3 py-1.5 rounded-lg bg-obsidian-elevated border border-obsidian-border text-white text-xs font-mono">HTML</span>
+<span class="px-3 py-1.5 rounded-lg bg-obsidian-elevated border border-obsidian-border text-white text-xs font-mono">CSS</span>
+<span class="px-3 py-1.5 rounded-lg bg-obsidian-elevated border border-obsidian-border text-white text-xs font-mono">JavaScript</span>
+</div>
+<p class="text-xs text-slate-muted mt-auto pt-5"><span class="text-slate-subtle">Dipakai di:</span> Buku Kontak, Nabung Yuk</p>
+</div>
+<!-- Col 2: Mobile (PKL) -->
+<div class="bg-obsidian-card border border-obsidian-border rounded-2xl p-6 flex flex-col">
+<div class="flex items-center gap-3 mb-5">
+<div class="w-10 h-10 rounded-lg bg-amber-350/10 text-amber-350 flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">smartphone</span>
+</div>
+<div>
+<h3 class="font-grotesk font-bold text-white text-base">Mobile</h3>
+<span class="text-xs font-mono text-slate-muted">Pengalaman PKL</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1.5 rounded-lg bg-obsidian-elevated border border-obsidian-border text-white text-xs font-mono">React Native</span>
+<span class="px-3 py-1.5 rounded-lg bg-obsidian-elevated border border-obsidian-border text-white text-xs font-mono">Expo</span>
+<span class="px-3 py-1.5 rounded-lg bg-obsidian-elevated border border-obsidian-border text-white text-xs font-mono">TypeScript</span>
+<span class="px-3 py-1.5 rounded-lg bg-obsidian-elevated border border-obsidian-border text-white text-xs font-mono">Tes otomatis</span>
+</div>
+<p class="text-xs text-slate-muted mt-auto pt-5"><span class="text-slate-subtle">Dipakai di:</span> WowOmni, JABNET Pelanggan. Masih terus saya pelajari.</p>
+</div>
+<!-- Col 3: Tools & fundamentals -->
+<div class="bg-obsidian-card border border-obsidian-border rounded-2xl p-6 flex flex-col">
+<div class="flex items-center gap-3 mb-5">
+<div class="w-10 h-10 rounded-lg bg-cyan-400/10 text-cyan-300 flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">construction</span>
+</div>
+<div>
+<h3 class="font-grotesk font-bold text-white text-base">Alat &amp; Dasar</h3>
+<span class="text-xs font-mono text-slate-muted">Alur kerja harian</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1.5 rounded-lg bg-obsidian-elevated border border-obsidian-border text-white text-xs font-mono">Git &amp; GitHub</span>
+<span class="px-3 py-1.5 rounded-lg bg-obsidian-elevated border border-obsidian-border text-white text-xs font-mono">Pull Request</span>
+<span class="px-3 py-1.5 rounded-lg bg-obsidian-elevated border border-obsidian-border text-white text-xs font-mono">VS Code</span>
+<span class="px-3 py-1.5 rounded-lg bg-obsidian-elevated border border-obsidian-border text-white text-xs font-mono">Figma (ke kode)</span>
+<span class="px-3 py-1.5 rounded-lg bg-obsidian-elevated border border-obsidian-border text-white text-xs font-mono">XAMPP</span>
+<span class="px-3 py-1.5 rounded-lg bg-obsidian-elevated border border-obsidian-border text-white text-xs font-mono">Postman</span>
+<span class="px-3 py-1.5 rounded-lg bg-obsidian-elevated border border-obsidian-border text-white text-xs font-mono">Chrome DevTools</span>
+<span class="px-3 py-1.5 rounded-lg bg-obsidian-elevated border border-obsidian-border text-white text-xs font-mono">Java dasar (OOP)</span>
+</div>
+</div>
+<!-- Col 4: Soft Skills -->
+<div class="bg-obsidian-card border border-obsidian-border rounded-2xl p-6">
+<div class="flex items-center gap-3 mb-5">
+<div class="w-10 h-10 rounded-lg bg-emerald-400/10 text-emerald-400 flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">psychology</span>
+</div>
+<div>
+<h3 class="font-grotesk font-bold text-white text-base">Soft Skills</h3>
+<span class="text-xs font-mono text-slate-muted">Dengan buktinya</span>
+</div>
+</div>
+<ul class="space-y-3 text-xs">
+<li class="flex items-start gap-2 text-slate-subtle">
+<span class="material-symbols-outlined text-emerald-400 text-[16px]">check_circle</span>
+<span><strong class="text-white font-semibold">Teliti mencari akar masalah</strong> — contohnya bug Simpan Gambar di WowOmni.</span>
+</li>
+<li class="flex items-start gap-2 text-slate-subtle">
+<span class="material-symbols-outlined text-emerald-400 text-[16px]">check_circle</span>
+<span><strong class="text-white font-semibold">Kerja tim</strong> — terbiasa dengan pull request dan review kode.</span>
+</li>
+<li class="flex items-start gap-2 text-slate-subtle">
+<span class="material-symbols-outlined text-emerald-400 text-[16px]">check_circle</span>
+<span><strong class="text-white font-semibold">Cepat belajar</strong> — mulai React Native dari nol saat PKL.</span>
+</li>
+<li class="flex items-start gap-2 text-slate-subtle">
+<span class="material-symbols-outlined text-emerald-400 text-[16px]">check_circle</span>
+<span><strong class="text-white font-semibold">Disiplin &amp; mandiri</strong> — terbiasa dengan ritme sekolah berasrama.</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Certificates & Training -->
+<h3 class="font-grotesk font-bold text-white text-xl mb-5 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[24px]">workspace_premium</span>
+          Sertifikat
+        </h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Dicoding -->
+<article class="bg-obsidian-card border border-primary/30 rounded-2xl overflow-hidden flex flex-col group">
+<a aria-label="Buka sertifikat Dicoding (PDF)" class="block relative aspect-[1.414] overflow-hidden border-b border-obsidian-border bg-white" href="./assets/sertifikat/sertifikat-dicoding-dasar-pemrograman-web.pdf" rel="noopener noreferrer" target="_blank">
+<img alt="Sertifikat Dicoding Belajar Dasar Pemrograman Web atas nama Fachri Hamzah Pulungan" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500" height="637" src="./assets/sertifikat/sertifikat-dicoding-dasar-pemrograman-web.jpg" width="900"/>
+</a>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex flex-wrap items-center gap-2">
+<h4 class="font-grotesk font-extrabold text-lg text-white">Belajar Dasar Pemrograman Web</h4>
+<span class="px-2 py-0.5 rounded-full bg-emerald-400/15 text-emerald-400 font-mono text-[11px] font-bold">Lulus</span>
+</div>
+<p class="text-amber-350 font-mono text-xs mt-1">Dicoding Academy · 8 Desember 2024</p>
+<p class="text-slate-muted text-sm mt-2 leading-relaxed flex-1">
+                Kelas 41 jam: struktur HTML dan elemen semantik, CSS (selector, box model, positioning), serta layout responsif dengan Flexbox dan media query. Ditutup ujian akhir dan submission halaman website.
+              </p>
+<p class="font-mono text-[11px] text-slate-muted mt-3">No. 1RXY29O5QXVM · berlaku hingga Des 2027</p>
+<div class="flex flex-wrap gap-3 mt-4">
+<a class="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-primary text-on-primary font-grotesk font-bold text-sm hover:brightness-110 transition-all" href="https://www.dicoding.com/certificates/1RXY29O5QXVM" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span>Verifikasi di Dicoding</span>
+</a>
+<a class="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-obsidian-elevated border border-obsidian-border text-white font-grotesk font-semibold text-sm hover:border-primary transition-all" href="./assets/sertifikat/sertifikat-dicoding-dasar-pemrograman-web.pdf" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
+<span>Lihat PDF</span>
+</a>
+</div>
+</div>
+</article>
+<!-- RevoU -->
+<article class="bg-obsidian-card border border-obsidian-border rounded-2xl overflow-hidden flex flex-col group">
+<a aria-label="Buka sertifikat RevoU (PDF)" class="block relative aspect-[1.414] overflow-hidden border-b border-obsidian-border bg-white" href="./assets/sertifikat/sertifikat-revou-coding-camp.pdf" rel="noopener noreferrer" target="_blank">
+<img alt="Sertifikat RevoU Coding Camp Intro to Software Engineering atas nama Fachri Hamzah Pulungan" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500" height="638" src="./assets/sertifikat/sertifikat-revou-coding-camp.jpg" width="901"/>
+</a>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex flex-wrap items-center gap-2">
+<h4 class="font-grotesk font-extrabold text-lg text-white">Coding Camp: Intro to Software Engineering</h4>
+</div>
+<p class="text-amber-350 font-mono text-xs mt-1">RevoU · 26 September 2025</p>
+<p class="text-slate-muted text-sm mt-2 leading-relaxed flex-1">
+                Kursus online bersertifikat selama 1 minggu tentang dasar rekayasa perangkat lunak. Tugasnya membuat website profil sederhana dengan HTML, CSS, dan JavaScript.
+              </p>
+<p class="font-mono text-[11px] text-slate-muted mt-3">Sertifikat kehadiran · No. CCSE 220925-01-1-00145</p>
+<div class="flex flex-wrap gap-3 mt-4">
+<a class="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-obsidian-elevated border border-obsidian-border text-white font-grotesk font-semibold text-sm hover:border-amber-350 transition-all" href="./assets/sertifikat/sertifikat-revou-coding-camp.pdf" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
+<span>Lihat PDF</span>
+</a>
+<a class="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-obsidian-elevated border border-obsidian-border text-white font-grotesk font-semibold text-sm hover:border-amber-350 transition-all" href="https://github.com/hamzahalip/projek-revo-u" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">code</span>
+<span>Lihat Tugasnya</span>
+</a>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- ==================== CONTACT SECTION ==================== -->
+<section class="w-full py-20 md:py-28 relative overflow-hidden bg-obsidian" id="kontak">
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[350px] bg-gradient-to-r from-primary/15 via-cyan-400/10 to-amber-350/10 blur-[100px] pointer-events-none"></div>
+<div class="relative max-w-[1280px] mx-auto px-5 md:px-8">
+<div class="bg-obsidian-card border border-obsidian-border rounded-3xl p-8 md:p-14 text-center flex flex-col items-center shadow-2xl">
+<span class="font-mono text-xs uppercase tracking-widest text-primary px-3 py-1 rounded-full bg-primary/10 border border-primary/30 mb-4">
+          // 05 — Kontak
+        </span>
+<h2 class="font-grotesk font-extrabold text-3xl sm:text-4xl md:text-5xl text-white max-w-3xl leading-tight">
+          Siap Bergabung dengan Tim Anda di 2027
+        </h2>
+<p class="text-slate-muted text-base md:text-lg max-w-2xl mt-4 leading-relaxed">
+          Terbuka untuk posisi <strong class="text-slate-subtle">Junior Web Developer</strong> atau program magang dan On-the-Job Training setelah lulus. Untuk pertanyaan atau undangan wawancara, silakan hubungi saya.
+        </p>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 w-full mt-10">
+<!-- WhatsApp Card -->
+<a class="p-6 rounded-2xl bg-obsidian-elevated border border-obsidian-border hover:border-emerald-400 hover:shadow-[0_0_20px_rgba(52,211,153,0.2)] transition-all group flex flex-col items-center" href="https://wa.me/6285770237679" rel="noopener noreferrer" target="_blank">
+<div class="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 flex items-center justify-center mb-3 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[24px]">chat</span>
+</div>
+<span class="font-grotesk font-bold text-white text-base">WhatsApp</span>
+<span class="font-mono text-xs text-slate-muted mt-1">+62 857 7023 7679</span>
+<span class="text-emerald-400 font-mono text-xs font-semibold mt-4 flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+              Chat Sekarang →
+            </span>
+</a>
+<!-- Email Card -->
+<a class="p-6 rounded-2xl bg-obsidian-elevated border border-obsidian-border hover:border-primary hover:shadow-glow-cyan transition-all group flex flex-col items-center" href="mailto:fachrihamzah156@gmail.com">
+<div class="w-12 h-12 rounded-xl bg-primary/10 border border-primary/30 text-primary flex items-center justify-center mb-3 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[24px]">mail</span>
+</div>
+<span class="font-grotesk font-bold text-white text-base">Email</span>
+<span class="font-mono text-xs text-slate-muted mt-1 truncate max-w-full">fachrihamzah156@gmail.com</span>
+<span class="text-primary font-mono text-xs font-semibold mt-4 flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+              Kirim Email →
+            </span>
+</a>
+<!-- LinkedIn Card -->
+<a class="p-6 rounded-2xl bg-obsidian-elevated border border-obsidian-border hover:border-cyan-300 transition-all group flex flex-col items-center" href="https://www.linkedin.com/in/fachri-hamzah-1a106333a/" rel="noopener noreferrer" target="_blank">
+<div class="w-12 h-12 rounded-xl bg-cyan-400/10 border border-cyan-400/30 text-cyan-300 flex items-center justify-center mb-3 group-hover:scale-110 transition-transform">
+<svg aria-hidden="true" class="w-[22px] h-[22px]" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+</div>
+<span class="font-grotesk font-bold text-white text-base">LinkedIn</span>
+<span class="font-mono text-xs text-slate-muted mt-1">Fachri Hamzah</span>
+<span class="text-cyan-300 font-mono text-xs font-semibold mt-4 flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+              Lihat Profil →
+            </span>
+</a>
+<!-- GitHub Card -->
+<a class="p-6 rounded-2xl bg-obsidian-elevated border border-obsidian-border hover:border-amber-350 transition-all group flex flex-col items-center" href="https://github.com/hamzahalip" rel="noopener noreferrer" target="_blank">
+<div class="w-12 h-12 rounded-xl bg-amber-350/10 border border-amber-350/30 text-amber-350 flex items-center justify-center mb-3 group-hover:scale-110 transition-transform">
+<svg aria-hidden="true" class="w-[22px] h-[22px]" fill="currentColor" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+</div>
+<span class="font-grotesk font-bold text-white text-base">GitHub</span>
+<span class="font-mono text-xs text-slate-muted mt-1">@hamzahalip</span>
+<span class="text-amber-350 font-mono text-xs font-semibold mt-4 flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+              Lihat Repositori →
+            </span>
+</a>
+</div>
+<a class="mt-10 inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-primary text-on-primary font-grotesk font-bold text-base hover:shadow-glow-cyan hover:brightness-110 active:scale-95 transition-all" download="" href="./Fachri-Hamzah-Pulungan-CV.pdf">
+<span class="material-symbols-outlined text-[20px]">download</span>
+<span>Unduh CV (PDF)</span>
+</a>
+</div>
+</div>
+</section>
+</main>
+<!-- ==================== FOOTER ==================== -->
+<footer class="w-full bg-obsidian border-t border-obsidian-border py-8">
+<div class="max-w-[1280px] mx-auto px-5 md:px-8 flex flex-col md:flex-row items-center justify-between gap-4">
+<div class="flex items-center gap-3 text-center md:text-left">
+<div class="w-7 h-7 rounded bg-primary/10 border border-primary/30 flex items-center justify-center text-primary font-mono text-xs font-bold">
+        &lt;/&gt;
+      </div>
+<p class="font-mono text-xs text-slate-muted">
+        © 2026 Fachri Hamzah Pulungan
+      </p>
+</div>
+<div class="flex items-center gap-6 font-mono text-xs text-slate-muted">
+<a class="hover:text-primary transition-colors" href="https://github.com/hamzahalip" rel="noopener noreferrer" target="_blank">GitHub</a>
+<a class="hover:text-primary transition-colors" href="https://www.linkedin.com/in/fachri-hamzah-1a106333a/" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+<a class="hover:text-emerald-400 transition-colors" href="https://wa.me/6285770237679" rel="noopener noreferrer" target="_blank">WhatsApp</a>
+<a class="hover:text-amber-350 transition-colors" href="mailto:fachrihamzah156@gmail.com">Email</a>
+</div>
+</div>
+</footer>
+<script>
+  (function () {
+    var root = document.documentElement;
+    var btn = document.getElementById("theme-toggle");
+    var meta = document.querySelector('meta[name="theme-color"]');
+    function sync() {
+      var dark = root.classList.contains("dark");
+      btn.setAttribute("aria-label", dark ? "Ganti ke mode terang" : "Ganti ke mode gelap");
+      if (meta) meta.setAttribute("content", dark ? "#07090E" : "#F6F8FB");
+    }
+    btn.addEventListener("click", function () {
+      var dark = root.classList.toggle("dark");
+      try { localStorage.setItem("theme", dark ? "dark" : "light"); } catch (e) {}
+      sync();
+    });
+    sync();
+  })();
+</script>
+</body></html>

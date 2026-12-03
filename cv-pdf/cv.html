@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>CV — Fachri Hamzah Pulungan</title>
+<!-- Sumber untuk Fachri-Hamzah-Pulungan-CV.pdf. Edit file ini, lalu cetak ulang ke PDF (lihat README di folder ini). -->
+<style>
+  @page { size: A4; margin: 11mm 13mm 10mm 13mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", Arial, Helvetica, sans-serif; font-size: 9.1pt; line-height: 1.34; color: #1a1f2b; margin: 0; }
+  a { color: #0b6fa4; text-decoration: none; }
+  header { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; padding-bottom: 9px; border-bottom: 2px solid #0b6fa4; }
+  h1 { font-size: 21pt; margin: 0; letter-spacing: -0.3px; color: #0d1320; }
+  .role { font-size: 11pt; font-weight: 600; color: #0b6fa4; margin-top: 1px; }
+  .contact { margin-top: 6px; font-size: 8.8pt; color: #3a4456; }
+  .contact span { white-space: nowrap; }
+  .contact span + span::before { content: "  |  "; color: #9aa5b5; white-space: pre; }
+  .photo { width: 78px; height: 96px; object-fit: cover; object-position: top; border-radius: 6px; flex-shrink: 0; }
+  h2 { font-size: 10pt; text-transform: uppercase; letter-spacing: 1.2px; color: #0b6fa4; margin: 9px 0 4px; padding-bottom: 2px; border-bottom: 1px solid #d5dde8; }
+  p { margin: 0 0 4px; }
+  .item { margin-bottom: 5px; break-inside: avoid; }
+  .row { display: flex; justify-content: space-between; gap: 12px; }
+  .title { font-weight: 700; color: #0d1320; }
+  .org { font-weight: 600; color: #3a4456; }
+  .date { color: #5a6577; font-size: 8.8pt; white-space: nowrap; }
+  .sub { font-weight: 700; color: #0d1320; margin: 4px 0 1px; }
+  .sub em { font-weight: 400; font-style: normal; color: #5a6577; }
+  ul { margin: 2px 0 0; padding-left: 15px; }
+  li { margin-bottom: 0.5px; }
+  .note { font-size: 8.6pt; color: #5a6577; font-style: italic; }
+  .skills { display: grid; grid-template-columns: 92px 1fr; row-gap: 2px; }
+  .skills b { color: #0d1320; }
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>Fachri Hamzah Pulungan</h1>
+    <div class="role">Junior Web Developer (Laravel)</div>
+    <div class="contact">
+      <span>Depok, Jawa Barat</span><span>+62 857 7023 7679</span><span><a href="mailto:fachrihamzah156@gmail.com">fachrihamzah156@gmail.com</a></span>
+    </div>
+    <div class="contact">
+      <span><a href="https://porto.fachriezh.my.id/">porto.fachriezh.my.id</a></span><span><a href="https://github.com/hamzahalip">github.com/hamzahalip</a></span><span><a href="https://www.linkedin.com/in/fachri-hamzah-1a106333a/">linkedin.com/in/fachri-hamzah-1a106333a</a></span>
+    </div>
+  </div>
+  <img class="photo" src="../assets/projects/foto_profil_web.jpg" alt="Foto Fachri Hamzah Pulungan">
+</header>
+
+<h2>Ringkasan</h2>
+<p>Siswa kelas XII Pengembangan Perangkat Lunak dan Gim (PPLG) di SMK Wikrama 1 Garut, lulus 2027. Membangun aplikasi web dengan Laravel, PHP, MySQL, dan Tailwind CSS. Selama PKL di PT Arkanova Cipta Inovasi, ikut mengembangkan dua aplikasi Android dengan React Native dan TypeScript, bekerja lewat pull request yang ditinjau pembimbing dan menjaga kualitas dengan tes otomatis. Siap bekerja penuh waktu setelah lulus.</p>
+
+<h2>Pengalaman</h2>
+<div class="item">
+  <div class="row"><span class="title">Web Developer (Praktik Kerja Lapangan)</span><span class="date">1 Sep 2026 – 20 Nov 2026</span></div>
+  <div class="org">PT Arkanova Cipta Inovasi (Arkanova) — penyedia layanan internet fiber optik dan solusi IT di Garut, Jawa Barat (merek layanan: JABNET)</div>
+
+  <div class="sub">WowOmni <em>— aplikasi Android layanan pelanggan JABNET · React Native, Expo, TypeScript</em></div>
+  <ul>
+    <li>Mengembangkan dan merilis 6 versi aplikasi (1.0.0 sampai 1.1.1) di Google Play jalur pengujian internal, termasuk menyiapkan file rilis (AAB) dan catatan perubahan per versi.</li>
+    <li>Memperbarui basis aplikasi dari Chatwoot Mobile 4.9.1 ke 4.9.11 (perbaikan crash dan stabilitas) dan menguji coba versi 4.11.3.</li>
+    <li>Menemukan penyebab fitur Simpan Gambar ke Galeri yang selalu gagal (versi pustaka berubah), memperbaikinya, lalu menambah tes otomatis.</li>
+    <li>Memperbaiki ikon notifikasi di HP Xiaomi/Redmi dan pesan baru yang kadang tidak muncul setelah koneksi real-time tersambung kembali.</li>
+    <li>Menjaga kualitas dengan 511 tes otomatis yang lulus sebelum tiap rilis.</li>
+  </ul>
+
+  <div class="sub">JABNET Pelanggan <em>— aplikasi Android pelanggan, terhubung ke Billing JABNET · React Native, Expo, TypeScript</em></div>
+  <ul>
+    <li>Menerapkan desain baru dari mockup Figma ke sekitar 28 layar aplikasi (kop halaman bergradasi, ikon ilustrasi, tombol aksen, navigasi bawah).</li>
+    <li>Menambahkan fitur Ambil Foto di halaman Upload Bukti Transfer, termasuk izin kamera, dan mengujinya langsung di HP.</li>
+    <li>Memperbaiki masalah login, Tambah Komplain, dan tombol Kembali di Riwayat Pembayaran, disertai tes otomatis; menguji aplikasi tanpa internet, setelah tutup paksa, dan di latar belakang.</li>
+    <li>Bekerja dengan alur tim lewat Git/GitHub: pull request yang ditinjau dan digabung pembimbing, serta catatan keputusan teknis (ADR).</li>
+  </ul>
+  <p class="note">Proyek internal milik perusahaan; kode sumber tidak dipublikasikan.</p>
+</div>
+
+<h2>Proyek</h2>
+<div class="item">
+  <div class="row"><span class="title">Aplikasi Buku Kontak Digital</span><span class="date"><a href="https://github.com/hamzahalip/Aplikasi-Buku-Kontak-ATS-">github.com/hamzahalip/Aplikasi-Buku-Kontak-ATS-</a></span></div>
+  <p>Pengelolaan kontak dengan login pengguna, pengelompokan per grup dan perusahaan, pencarian, serta CRUD lengkap. <i>Laravel 12, PHP, Blade, MySQL, Tailwind CSS, Breeze.</i></p>
+</div>
+<div class="item">
+  <div class="row"><span class="title">Nabung Yuk — Catatan Keuangan</span><span class="date"><a href="https://github.com/hamzahalip/Aplikasi-Nabung-Yuk">github.com/hamzahalip/Aplikasi-Nabung-Yuk</a></span></div>
+  <p>Pencatat pemasukan dan pengeluaran dengan kategori transaksi, ringkasan saldo otomatis, riwayat transaksi, dan login pengguna. <i>Laravel 12, PHP, Blade, Tailwind CSS, Breeze.</i></p>
+</div>
+
+<h2>Pendidikan</h2>
+<div class="item">
+  <div class="row"><span class="title">SMK Wikrama 1 Garut — Pengembangan Perangkat Lunak dan Gim (PPLG)</span><span class="date">2024 – 2027 (perkiraan lulus)</span></div>
+  <p>Sekolah berasrama. Materi: Java dasar (OOP), PHP, Laravel, HTML, CSS, JavaScript, MySQL, Git/GitHub. Uji kompetensi jurusan dijadwalkan 2027.</p>
+</div>
+
+<h2>Keahlian</h2>
+<div class="skills">
+  <b>Web</b><span>Laravel, PHP, Blade, MySQL, Tailwind CSS, Bootstrap, HTML, CSS, JavaScript</span>
+  <b>Mobile</b><span>React Native, Expo, TypeScript, tes otomatis (pengalaman PKL)</span>
+  <b>Alat</b><span>Git &amp; GitHub (pull request, review), VS Code, Figma, XAMPP, Postman, Chrome DevTools</span>
+  <b>Lainnya</b><span>Java dasar (OOP)</span>
+  <b>Bahasa</b><span>Indonesia (native), Inggris (membaca dokumentasi teknis)</span>
+</div>
+
+<h2>Sertifikat &amp; Pelatihan</h2>
+<div class="skills">
+  <b>Sep 2025</b><span>Coding Camp: Intro to Software Engineering — RevoU (online, 1 minggu)</span>
+  <b>Des 2024</b><span>Belajar Dasar Pemrograman Web — Dicoding (41 jam) · <a href="https://www.dicoding.com/certificates/1RXY29O5QXVM">dicoding.com/certificates/1RXY29O5QXVM</a></span>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,10 @@
+# Bukan bagian website
+_backup/
+.claude/
+assets.zip
+upload-ke-cpanel.zip
+CARA-UPDATE-WEBSITE.md
+
+# Gambar asli yang sudah diganti versi kecil (.jpg)
+assets/projects/*.png
+assets/projects/foto_profil.jpg
